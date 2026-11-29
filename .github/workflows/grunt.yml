@@ -19,10 +19,10 @@ jobs:
         node: [26]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.1.0
         with:
           node-version: ${{ matrix.node }}
       - run: npm install
-      - run: npm install --force -g grunt-cli
+      - run: npm install --force -g grunt-cli@1.5.0
       - run: grunt
