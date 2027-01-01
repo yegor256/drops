@@ -27,8 +27,13 @@
 @media (max-width: 1023px) {
   .no-tablet,
   .printer-only,
-  .mobile-only,
   .desktop-only {
+    @include hidden;
+  }
+}
+
+@media (width > 640px) {
+  .mobile-only {
     @include hidden;
   }
 }
